@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en" data-theme="vellum">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loenese Orthography — Specimen &amp; Primer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="#top">
+        <span class="brand-glyph" id="brand-glyph" aria-hidden="true">&#x10000B;&#x10000E;&#x100004;&#x10000D;</span>
+        <span class="brand-meta">
+          <span class="brand-title">Loenese Orthography</span>
+          <span class="brand-sub">Fifth Epoch Primer · Plane 16 Specimen</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#specimen">I. Specimen</a>
+        <a href="#lessons">II. Primer</a>
+        <a href="#scriptorium">III. Scriptorium</a>
+        <a href="#compositor">IV. Compositor</a>
+        <a href="#folio">V. Folio</a>
+      </nav>
+
+      <div class="masthead-actions">
+        <div class="mastery-pill" title="Glyphs mastered in drills">
+          <span class="mono-label">Mastered</span>
+          <strong id="global-mastered">0 / 36</strong>
+        </div>
+        <button id="theme-toggle" class="btn-outline btn-sm" type="button" aria-label="Toggle color theme">
+          Obsidian Folio
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO BROADSIDE -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-editorial">
+          <p class="eyebrow">Backlund Royal Press · Monograph No. IV</p>
+          <h1>Read &amp; write the <em>Loenese</em> script without guesswork.</h1>
+          <p class="hero-lead">
+            A complete typographic primer for the twenty-six letters and ten pillar numerals of the Loen Kingdom.
+            Built around real glyph anatomy, false-friend traps, adaptive sight-reading drills, and a live Plane 16 compositor.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#lessons" class="btn-primary">Begin Graduated Primer</a>
+            <a href="#scriptorium" class="btn-outline">Enter Scriptorium Drills</a>
+          </div>
+          <dl class="hero-specs">
+            <div>
+              <dt>Repertoire</dt>
+              <dd>26 Letters · 10 Numerals</dd>
+            </div>
+            <div>
+              <dt>Case System</dt>
+              <dd>Unicameral (Single Case)</dd>
+            </div>
+            <div>
+              <dt>Encoding</dt>
+              <dd>U+100000 – U+100023</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="broadside" aria-label="Interactive Broadside Specimen">
+          <div class="broadside-head">
+            <span>SPECIMEN PLATE 01 · INTERACTIVE GLOSS</span>
+            <span>HOVER OR TAP ANY LINE</span>
+          </div>
+          <div class="broadside-body" id="hero-broadside">
+            <div class="broadside-line" data-gloss="BACKLUND · 1349">
+              <span class="loen broadside-lg">&#x100001;&#x100000;&#x100002;&#x10000A;&#x10000B;&#x100014;&#x10000D;&#x100003; · &#x10001A;&#x10001C;&#x10001D;&#x100022;</span>
+              <span class="gloss-reveal">BACKLUND · 1349</span>
+            </div>
+            <div class="broadside-line" data-gloss="PRAISE THE FOOL">
+              <span class="loen broadside-xl">&#x10000F;&#x100011;&#x100000;&#x100008;&#x100012;&#x100004; &#x100013;&#x100007;&#x100004; &#x100005;&#x10000E;&#x10000E;&#x10000B;</span>
+              <span class="gloss-reveal">PRAISE THE FOOL</span>
+            </div>
+            <div class="broadside-line" data-gloss="CHURCH OF EVERNIGHT">
+              <span class="loen broadside-md">&#x100002;&#x100007;&#x100014;&#x100011;&#x100002;&#x100007; &#x10000E;&#x100005; &#x100004;&#x100015;&#x100004;&#x100011;&#x10000D;&#x100008;&#x100006;&#x100007;&#x100013;</span>
+              <span class="gloss-reveal">CHURCH OF EVERNIGHT</span>
+            </div>
+            <div class="broadside-line" data-gloss="TINGEN · RUEGEN STREET">
+              <span class="loen broadside-sm">&#x100013;&#x100008;&#x10000D;&#x100006;&#x100004;&#x10000D; · &#x100011;&#x100014;&#x100004;&#x100006;&#x100004;&#x10000D; &#x100012;&#x100013;&#x100011;&#x100004;&#x100004;&#x100013;</span>
+              <span class="gloss-reveal">TINGEN · RUEGEN STREET</span>
+            </div>
+          </div>
+          <div class="broadside-foot">
+            <span>Tip: Watch <span class="loen">&#x100003;</span> (D), <span class="loen">&#x100013;</span> (T), and <span class="loen">&#x100019;</span> (Z)—they impersonate Latin P, ?, and V.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION I: SPECIMEN & ANATOMY -->
+    <section id="specimen" class="section">
+      <div class="section-header">
+        <div>
+          <p class="section-num">§ I · Specimen &amp; Anatomy</p>
+          <h2>The Thirty-Six Glyphs</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Glyph groups">
+          <button class="filter-btn active" data-filter="all" type="button">All 36</button>
+          <button class="filter-btn" data-filter="familiar" type="button">Familiar (9)</button>
+          <button class="filter-btn" data-filter="trap" type="button">False Friends (7)</button>
+          <button class="filter-btn" data-filter="asymmetric" type="button">Asymmetric (10)</button>
+          <button class="filter-btn" data-filter="numeral" type="button">Numerals I–X (10)</button>
+        </div>
+      </div>
+
+      <div class="specimen-layout">
+        <div class="glyph-grid" id="glyph-grid" aria-label="Loenese character grid"></div>
+
+        <aside class="inspector" id="glyph-inspector" aria-live="polite">
+          <div class="inspector-top">
+            <span class="mono-label" id="insp-category">LETTER</span>
+            <span class="mono-label" id="insp-codepoint">U+100000</span>
+          </div>
+
+          <div class="specimen-box">
+            <div class="guide-cap"><span>CAP</span></div>
+            <div class="guide-xh"><span>X-H</span></div>
+            <div class="guide-base"><span>BASE</span></div>
+            <div class="specimen-char loen" id="insp-glyph">&#x100000;</div>
+          </div>
+
+          <div class="inspector-title-row">
+            <div>
+              <h3 id="insp-latin">A / a</h3>
+              <p class="insp-sub" id="insp-name">Delta Triangle</p>
+            </div>
+            <span class="badge" id="insp-badge">Familiar</span>
+          </div>
+
+          <div class="inspector-notes">
+            <h4>Visual Mnemonic</h4>
+            <p id="insp-mnemonic"></p>
+            <h4>Reading Trap / Detail</h4>
+            <p id="insp-trap"></p>
+            <h4>Example Word</h4>
+            <p class="example-word">
+              <span class="loen ex-loen" id="insp-ex-loen"></span>
+              <span class="ex-eng" id="insp-ex-eng"></span>
+            </p>
+          </div>
+
+          <div class="inspector-actions">
+            <button id="insp-copy" class="btn-primary btn-sm" type="button">Copy Glyph</button>
+            <button id="insp-master" class="btn-outline btn-sm" type="button">Mark Mastered</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION II: GRADUATED PRIMER -->
+    <section id="lessons" class="section">
+      <div class="section-header">
+        <div>
+          <p class="section-num">§ II · Graduated Primer</p>
+          <h2>Five Lessons to Fluency</h2>
+        </div>
+        <p class="section-summary">
+          Every lesson pairs structural rules with an immediate check. Complete the micro-quiz at the bottom of each lesson to unlock mastery credit.
+        </p>
+      </div>
+
+      <div class="lessons-shell">
+        <div class="lesson-tabs" id="lesson-tabs" role="tablist"></div>
+        <article class="lesson-pane" id="lesson-pane"></article>
+      </div>
+    </section>
+
+    <!-- SECTION III: SCRIPTORIUM DRILLS -->
+    <section id="scriptorium" class="section">
+      <div class="section-header">
+        <div>
+          <p class="section-num">§ III · The Scriptorium</p>
+          <h2>Interactive Practice &amp; Drills</h2>
+        </div>
+        <div class="drill-stats">
+          <div><span class="mono-label">Streak</span><strong id="stat-streak">0</strong></div>
+          <div><span class="mono-label">Accuracy</span><strong id="stat-acc">—</strong></div>
+          <div><span class="mono-label">Answered</span><strong id="stat-total">0</strong></div>
+          <button id="reset-progress" class="btn-ghost" type="button" title="Reset drill stats &amp; mastery">Reset</button>
+        </div>
+      </div>
+
+      <div class="scriptorium-controls">
+        <div class="control-group">
+          <span class="mono-label">Mode</span>
+          <div class="segmented" id="drill-mode">
+            <button class="seg-btn active" data-mode="sight" type="button">Sight Reading</button>
+            <button class="seg-btn" data-mode="dictation" type="button">Typewriter Spelling</button>
+            <button class="seg-btn" data-mode="gauntlet" type="button">False-Friend Gauntlet</button>
+          </div>
+        </div>
+        <div class="control-group" id="tier-group">
+          <span class="mono-label">Material</span>
+          <div class="segmented" id="drill-tier">
+            <button class="seg-btn active" data-tier="letters" type="button">Letters</button>
+            <button class="seg-btn" data-tier="numerals" type="button">Numerals</button>
+            <button class="seg-btn" data-tier="words" type="button">Words</button>
+            <button class="seg-btn" data-tier="phrases" type="button">Phrases</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="drill-stage" id="drill-stage">
+        <div class="drill-prompt-meta">
+          <span class="mono-label" id="drill-instruction">DECODE THE LOENESE PROMPT</span>
+          <span class="mono-label" id="drill-hint-status"></span>
+        </div>
+
+        <div class="drill-display" id="drill-display"></div>
+
+        <!-- Sight reading & gauntlet input -->
+        <form class="drill-form" id="sight-form" autocomplete="off">
+          <input id="sight-input" type="text" placeholder="Type English reading and press Enter…" spellcheck="false">
+          <button class="btn-primary" type="submit">Check</button>
+          <button class="btn-outline" id="sight-hint-btn" type="button">Hint</button>
+          <button class="btn-ghost" id="sight-skip-btn" type="button">Skip</button>
+        </form>
+
+        <div class="mc-choices" id="mc-choices"></div>
+
+        <!-- Dictation virtual Loenese typewriter -->
+        <div class="typewriter-wrap hidden" id="dictation-wrap">
+          <div class="typed-preview">
+            <div class="loen typed-loen" id="dictation-typed"></div>
+            <div class="typed-actions">
+              <button class="btn-outline btn-sm" id="dictation-back" type="button">Backspace</button>
+              <button class="btn-outline btn-sm" id="dictation-clear" type="button">Clear</button>
+              <button class="btn-primary btn-sm" id="dictation-submit" type="button">Check Spelling</button>
+              <button class="btn-ghost btn-sm" id="dictation-hints-toggle" type="button">Hide Key Hints</button>
+            </div>
+          </div>
+          <div class="loen-keyboard" id="loen-keyboard"></div>
+        </div>
+
+        <div class="drill-feedback" id="drill-feedback" aria-live="polite"></div>
+
+        <div class="weak-strip" id="weak-strip">
+          <span class="mono-label">Focus Glyphs (Most Missed):</span>
+          <div class="weak-list" id="weak-list">None yet — start a round.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION IV: COMPOSITOR -->
+    <section id="compositor" class="section">
+      <div class="section-header">
+        <div>
+          <p class="section-num">§ IV · Typesetting Compositor</p>
+          <h2>Live Two-Way Translator &amp; Broadside Export</h2>
+        </div>
+        <div class="compositor-actions">
+          <button id="comp-copy-loen" class="btn-primary btn-sm" type="button">Copy Loenese Text</button>
+          <button id="comp-export-png" class="btn-outline btn-sm" type="button">Export PNG Specimen</button>
+        </div>
+      </div>
+
+      <div class="compositor-toolbar">
+        <label class="range-field">
+          <span>Size <strong id="comp-size-val">36px</strong></span>
+          <input id="comp-size" type="range" min="16" max="72" value="36">
+        </label>
+        <label class="range-field">
+          <span>Tracking <strong id="comp-track-val">0.04em</strong></span>
+          <input id="comp-track" type="range" min="-4" max="24" value="4">
+        </label>
+        <label class="check-field">
+          <input id="comp-gloss-toggle" type="checkbox" checked>
+          <span>Show Interlinear Gloss</span>
+        </label>
+      </div>
+
+      <div class="compositor-grid">
+        <div class="comp-pane">
+          <div class="comp-pane-head">
+            <span class="mono-label">English or Loenese Input</span>
+            <div class="preset-pills">
+              <button class="preset-btn" data-text="Praise the Fool. Backlund 1349." type="button">Fool Motto</button>
+              <button class="preset-btn" data-text="The Nighthawks of Tingen Guard the Gate." type="button">Tingen</button>
+              <button class="preset-btn" data-text="Sequence 9: Seer. Sequence 8: Clown." type="button">Seer Pathway</button>
+            </div>
+          </div>
+          <textarea id="comp-input" rows="5" spellcheck="false">Praise the Fool. Backlund 1349.</textarea>
+          <p class="comp-note">
+            Note: In Loenese numerals, key <code>0</code> represents the tenth numeral (<span class="loen">&#x100023;</span>, X) when standing alone or matches standard digits in dates like <code>1349</code>.
+          </p>
+        </div>
+
+        <div class="comp-pane comp-output-pane">
+          <div class="comp-pane-head">
+            <span class="mono-label">Typeset Specimen (Plane 16 PUA)</span>
+            <span class="mono-label" id="comp-char-count">0 glyphs</span>
+          </div>
+          <div class="comp-render loen" id="comp-render"></div>
+          <div class="comp-interlinear" id="comp-interlinear"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION V: FOLIO & PRINTABLE SHEET -->
+    <section id="folio" class="section">
+      <div class="section-header">
+        <div>
+          <p class="section-num">§ V · Historical Folio &amp; Reference</p>
+          <h2>Context &amp; Printable Desk Sheet</h2>
+        </div>
+        <button id="print-folio" class="btn-outline" type="button">Print / Save PDF Sheet</button>
+      </div>
+
+      <div class="folio-grid">
+        <div class="folio-prose">
+          <h3>Origins in the Fifth Epoch</h3>
+          <p>
+            Unlike Ancient Hermes, Jotun, or Dragonese—whose spoken syllables carry innate authority to stir spirituality—<strong>Loenese</strong> is a purely mortal administrative and vernacular tongue of the Loen Kingdom, descended from the Northern Continent's Ancient Feysac lineage.
+          </p>
+          <p>
+            Its printed alphabet shares simplified geometric curves with orthodox liturgical inscriptions of the Church of the Evernight Goddess and the Church of the Lord of Storms. Because it maps one-to-one onto twenty-six phonetic letters and ten upright pillar numerals, mastering the script is entirely a matter of visual recognition—especially separating the seven <em>false friends</em> whose silhouettes resemble unrelated Latin letters.
+          </p>
+
+          <h3>Reading Strategy</h3>
+          <ol class="strategy-list">
+            <li><strong>Anchor the Verticals:</strong> Numerals <code>I–X</code> are built on a single heavy vertical spine—check whether the top bar points <em>right</em> (<code>1</code>), <em>left</em> (<code>4, 6, 9</code>), or <em>both ways</em> (<code>5, 7, 8</code>), and whether a short lower hook is present (<code>2, 6, 7, 9</code>).</li>
+            <li><strong>Beware the Seven Traps:</strong> When reading fast, pause on <span class="loen">&#x100003;</span> (looks like P → actually <strong>D</strong>), <span class="loen">&#x100013;</span> (looks like ? → actually <strong>T</strong>), <span class="loen">&#x100019;</span> (looks like V → actually <strong>Z</strong>), <span class="loen">&#x100001;</span> (looks like Z → actually <strong>B</strong>), <span class="loen">&#x100017;</span> (looks like P → actually <strong>X</strong>), <span class="loen">&#x100014;</span> (looks like F → actually <strong>U</strong>), and <span class="loen">&#x100008;</span> (looks like U → actually <strong>I</strong>).</li>
+            <li><strong>Unicameral Script:</strong> Standard printed Loenese makes no uppercase/lowercase distinction; every letter sits cleanly on the baseline at uniform cap height.</li>
+          </ol>
+        </div>
+
+        <div class="folio-sheet" id="folio-sheet">
+          <div class="folio-sheet-head">
+            <span>DESK REFERENCE · ALL 36 CHARACTERS</span>
+            <span>U+100000 – U+100023</span>
+          </div>
+          <div class="folio-table" id="folio-table"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Loenese Orthography Primer · Local Archival Edition</span>
+    <span>Bundled with <code>LoenesePUA.otf</code> (U+100000–U+100023)</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
